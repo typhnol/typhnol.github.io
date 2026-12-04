@@ -38,6 +38,7 @@ textElements.forEach(element => {
 
 //COLLAPSIBLES
 
+//player
 var playBanner = document.getElementById("playbanner");
 var playBox = document.getElementById("playerframe");
 var indicatorP = document.getElementById("playbannerlabel");
@@ -68,6 +69,40 @@ function togglePlayerDisplay(){
 }
 playBanner.addEventListener("click", togglePlayerDisplay); 
 
+//chattable
+if (document.body.contains(document.getElementById("chattable"))) {
+    var chatBanner = document.getElementById("chatbanner");
+    var chatBox = document.getElementById("chattable");
+    var indicator = document.getElementById("bannerlabel");
+    var isOpened = localStorage.getItem("lastToggle") === "true";
+    if (isOpened) {
+        chatBox.style.bottom = "0px";
+        chatBanner.style.bottom = "400px";
+        indicator.innerHTML = "close chat";
+    } else {
+        chatBox.style.bottom = "-400px";
+        chatBanner.style.bottom = "0px";
+        indicator.innerHTML = "open chat";
+    }
+
+    function toggleChatDisplay(){
+        isOpened = !isOpened;
+        if (isOpened) {
+            chatBox.style.bottom = "0";
+            chatBanner.style.bottom = "400px";
+            indicator.innerHTML = "close chat";
+        } else {
+            chatBox.style.bottom = "-400px";
+            chatBanner.style.bottom = "0";
+            indicator.innerHTML = "open chat";
+        }
+            
+        localStorage.setItem("lastToggle", isOpened.toString());
+    }
+    chatBanner.addEventListener("click", toggleChatDisplay); 
+}
+
+//collapsible text
 const collapsetoggles = Array.from(document.querySelectorAll('.collapsetoggle'));
 const collapsibles = Array.from(document.querySelectorAll('.collapsible'));
 
@@ -93,36 +128,6 @@ function collapseopen(index){
         toggler.innerHTML = "hide";
     }
 }
-
-var chatBanner = document.getElementById("chatbanner");
-var chatBox = document.getElementById("chattable");
-var indicator = document.getElementById("bannerlabel");
-var isOpened = localStorage.getItem("lastToggle") === "true";
-if (isOpened) {
-    chatBox.style.bottom = "0px";
-    chatBanner.style.bottom = "400px";
-    indicator.innerHTML = "close chat";
-} else {
-    chatBox.style.bottom = "-400px";
-    chatBanner.style.bottom = "0px";
-    indicator.innerHTML = "open chat";
-}
-
-function toggleChatDisplay(){
-    isOpened = !isOpened;
-    if (isOpened) {
-        chatBox.style.bottom = "0";
-        chatBanner.style.bottom = "400px";
-        indicator.innerHTML = "close chat";
-    } else {
-        chatBox.style.bottom = "-400px";
-        chatBanner.style.bottom = "0";
-        indicator.innerHTML = "open chat";
-    }
-        
-    localStorage.setItem("lastToggle", isOpened.toString());
-}
-chatBanner.addEventListener("click", toggleChatDisplay); 
 
 //LINK SOUND EFFECTS
 
