@@ -31,7 +31,7 @@
 				</nav>
 			</div>
 			<section>
-				<h2>my collection of horribly coded minigames and things</h2>
+				<h2>my collection of horribly coded things</h2>
 				<div class="container2">
                     <!-- haha i do not know what i am doing! thanks coding train challenges btw -->
 					<div class="sand minigames">
@@ -56,9 +56,6 @@
 						<h3>click the image</h3>
 						<img id="motm" alt="media of the month" src="">
 					</div>
-					<div>
-						<iframe width="300" height="300" style="border:none" src="https://nvlk.dimden.dev/" name="neolink"></iframe>
-					</div>
 				</div>
 			</section>
 			<footer>
@@ -80,17 +77,15 @@
 			function getRandomInt(min, max) {
 				min = Math.ceil(min);
 				max = Math.floor(max);
-				return Math.floor(Math.random() * (max - min)) + min;
+				return Math.floor(Math.random() * (max - min + 1)) + min;
 			}
 
 			meme = document.getElementById("motm");
 
 			function changeImg() {
-				n = getRandomInt(1,24);
+				n = getRandomInt(1,36);
 				if (n==2||n==3||n==12||n==13){
 					meme.src = "resources/randimg/"+n+".gif";
-				} else if (n==8||n==10){
-					meme.src = "resources/randimg/"+n+".png";
 				} else {
 					meme.src = "resources/randimg/"+n+".jpg";
 				}
