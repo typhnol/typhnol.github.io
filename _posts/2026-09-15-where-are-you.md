@@ -18,7 +18,7 @@ i mean i wasn't a snail at making art by any means, but it was definitely hinder
 
 regardless, i survived so suck it highschool
 
-<img src="https://file.garden/Zlk30agh4hF11eOU/blogimages/9-15-26/graduation.png" width="200px" height="200px" alt="graduation">
+![graduation](https://file.garden/Zlk30agh4hF11eOU/blogimages/9-15-26/graduation.png){: width="200px" height="200px"}
 
 ## artfight
 
@@ -26,11 +26,11 @@ this was my first year participating in artfight, so that's super fun
 
 it was genuinely really enjoyable actually, more than i thought it would be. given all the negativity surrounding the event on social media, i was almost scared out of joining. not to mention how easily i can get burnt out maintaining projects over longer periods of time.
 
-i joined despite that, and it proved to be a worthwhile choice. i mean, i've NEVER in my ENTIRE life made 14 whole pieces all within a month. that genuinely would've sounded ludicrous to 2023-2024 me when i was making one piece every TWO months. 
+i joined despite that, and it proved to be a worthwhile choice. i mean, i've NEVER in my ENTIRE life made 14 whole pieces all within a month. that genuinely would've sounded ludicrous to 2023-2024 me when i was making one piece every TWO months.
 
 it also gave me the chance to experiment and improve my art, so that's always good.
 
-<img src="https://file.garden/Zlk30agh4hF11eOU/blogimages/9-15-26/artist.png" width="200px" height="200px" alt="locked in">
+![locked in](https://file.garden/Zlk30agh4hF11eOU/blogimages/9-15-26/artist.png){: width="200px" height="200px"}
 
 ## beepbox project???
 
@@ -40,13 +40,13 @@ i started the project last year as a sort of homage to undertale since it was un
 
 however, i do still really want to at least finish this project. maybe if i lock in i can finish the year with a bang.
 
-<img src="https://file.garden/Zlk30agh4hF11eOU/blogimages/9-15-26/record.png" width="200px" height="200px" alt="broken record">
+![broken record](https://file.garden/Zlk30agh4hF11eOU/blogimages/9-15-26/record.png){: width="200px" height="200px"}
 
 ## the fate of this blog
 
 i likely won't be posting actively on here since the only things i have to yap about are either my life (which of course i'd rather not divulge too much of) or my interests.
 
-i generally like to draw things out more than i like to write them though, so expect more visual art from me than written yap sessions about my interests. 
+i generally like to draw things out more than i like to write them though, so expect more visual art from me than written yap sessions about my interests.
 
 i did originally plan to talk about more of the things i like, such as undertale and deltarune, as well as other games i've played and really enjoyed like nine sols or hollow knight and silksong
 
@@ -58,4 +58,4 @@ anyways, basically this blog is going to be perpetually under life support and i
 
 thanks for reading
 
-<img src="https://file.garden/Zlk30agh4hF11eOU/blogimages/9-15-26/byebye.png" width="200px" height="200px" alt="goodbye">
+![goodbye](https://file.garden/Zlk30agh4hF11eOU/blogimages/9-15-26/byebye.png){: width="200px" height="200px"}
