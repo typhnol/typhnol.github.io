@@ -24,7 +24,7 @@ body {
   margin: 0;
   padding: 0;
   background-color: black;
-  background-image: url('resources/bg.jpg');
+  background-image: url(../resources/bg.jpg);
   background-size: 1200px 800px;
   color: red;
   font-family: VCR_OSD;
@@ -42,7 +42,7 @@ body:before {
   height: 100%;
   pointer-events: none;
   z-index: 1000;
-  background-image: url(resources/overlay.png);
+  background-image: url(../resources/overlay.png);
   background-repeat: repeat;
   background-position: 0 0;
   animation-name: Static;
@@ -60,7 +60,7 @@ body::after {
   height: 100%;
   pointer-events: none;
   z-index: 1000;
-  background-image: url(resources/overlay2.png);
+  background-image: url(../resources/overlay2.png);
   background-repeat: repeat;
   background-position: 0 0;
   animation-name: Static;

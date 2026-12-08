@@ -207,7 +207,7 @@ ul {
   color:whitesmoke;
   font-size:20px;
   margin:5px auto;
-  list-style-image:url('resources/karma10icon.png');
+  list-style-image:url('../resources/karma10icon.png');
 }
 li span{
 	display:inline-block;

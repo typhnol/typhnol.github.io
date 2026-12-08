@@ -51,20 +51,20 @@
       </div>
     </div>
     <div id="buttons">
-      <img src="assets/bestview.gif" class="button">
-      <a href="https://neocities.org/"><img src="assets/neocities.gif" class="button"></a>
-      <img src="assets/lain.gif" class="button">
+      <img src="../resources/buttons/bestview.gif" class="button">
+      <a href="https://neocities.org/"><img src="../resources/buttons/neocities.gif" class="button"></a>
+      <img src="../resources/buttons/lain.gif" class="button">
       <a href="https://v2isdead.com"><img src="https://file.garden/ZRZCFmwU6kvwz15s/buttons/dect.png" class="button"></a>
-      <a href="https://corru.observer/"><img src="assets/corru.gif" class="button"></a>
+      <a href="https://corru.observer/"><img src="../resources/buttons/corru.gif" class="button"></a>
     </div>
     <div id="stamps">
-      <img src="assets/peen.png" class="stamp">
-      <img src="assets/eyes.gif" class="stamp">
-      <img src="assets/gender.png" class="stamp">
-      <img src="assets/forget.gif" class="stamp">
-      <img src="assets/catirl.gif" class="stamp">
-      <img src="assets/getuhhh.png" class="stamp">
-      <img src="assets/baddecisions.png" class="stamp">
+      <img src="../resources/stamps/peen.png" class="stamp">
+      <img src="../resources/stamps/eyes.gif" class="stamp">
+      <img src="../resources/stamps/gender.png" class="stamp">
+      <img src="../resources/stamps/forget.gif" class="stamp">
+      <img src="../resources/stamps/catirl.gif" class="stamp">
+      <img src="../resources/stamps/getuhhh.png" class="stamp">
+      <img src="../resources/stamps/baddecisions.png" class="stamp">
     </div>
     <div id="whyIsThisHere">(c) 2024 typhnol</div>
     
@@ -73,13 +73,13 @@
       var month = d.getMonth() + 1;
       var day = d.getDate();
       var year = d.getFullYear(); 
-      for (let m = 0; m < 13; m++) {
-        if (month == 2){
-          document.getElementById("meme").src = "memers/meme2.gif";
-        } else if (month == m){
-          document.getElementById("meme").src = "memers/meme"+m+".jpg";
-        }
-      }
+      for(let m = 1; m < 13; m++) {
+			  if(month == 2) {
+				document.getElementById("meme").src = "../resources/randimg/meme2.gif";
+			  } else {
+				document.getElementById("meme").src = "../resources/randimg/meme"+month+".jpg";
+			  }
+			}
     </script>
   </body>
 </html>

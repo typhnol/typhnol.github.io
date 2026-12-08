@@ -33,7 +33,8 @@
 						<a href="javascript:delay('\home.html')" class="navlink lower" id="homelink">Home</a>
 						<a href="javascript:delay('\about.html')" class="navlink lower" id="aboutlink">About</a>
 						<a href="javascript:delay('\art.html')" class="navlink lower" id="artlink">Art</a>
-						<a href="javascript:delay('/blog.html')" class="navlink lower" id="bloglink">Blog</a>
+						<!-- <a href="javascript:delay('\blog.html')" class="navlink lower" id="bloglink">Blog</a> -->
+						<a class="navlink lower deactivated" id="bloglink">Blog</a>
 						<a href="javascript:delay('\entertainment.html')" class="navlink lower" id="funlink">Fun</a>
 					</nav>
 				</div>
@@ -73,7 +74,9 @@
 							<p class="dateEntry">//<br>ABC</p>
 							<br>
 							-->
-							<p class="dateEntry">11/4/26<br>Removed the "what am i listening to" widget. Not only does last.fm want a pro subscription to create api keys now, but also I think it's probably a good idea to disable the api key I've had displayed on a lovely little <span class="upper">public</span> javascript file. Never do this kids... learn how to do backend. Minor styling changes and added content to about page.</p>
+							<p class="dateEntry">11/8/26<br>Major overhaul on how art files were stored. Demolished entire blog system because it was held together by duct tape and dreams. Blog will be temporarily unavailable</p>
+							<br>
+							<p class="dateEntry">11/4/26<br>Removed the "what am i listening to" widget. Not only does last.fm want a pro subscription to create api keys now, but also I think it's probably a good idea to disable the api key I've had displayed on a lovely little <span class="upper"><em>public</em></span> javascript file. Never do this kids... learn how to do backend. Minor styling changes and added content to about page.</p>
 							<br>
 							<p class="dateEntry">10/20/26<br>Fanlisting section in about page.</p>
 							<br>
@@ -184,7 +187,7 @@
 			function getRandomInt(min, max) {
 				min = Math.ceil(min);
 				max = Math.floor(max);
-				return Math.floor(Math.random() * (max - min)) + min;
+				return Math.floor(Math.random() * (max - min + 1)) + min;
 			}
 
 			phm = document.getElementById("phm");

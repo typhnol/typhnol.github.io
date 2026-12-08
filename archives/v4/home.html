@@ -6,7 +6,7 @@
 		<title>TYPHNOL</title>
 		<link href="style.css" rel="stylesheet" type="text/css">
 		<meta name="darkreader-lock">
-		<link rel="icon" type="image/x-icon" href="resources/favicon.ico">
+		<link rel="icon" type="image/x-icon" href="../resources/favicon.ico">
 	</head>
 	<body>
 		<div><a href="/archive.html">> go back?</a></div>
@@ -23,7 +23,7 @@
 			</nav>
 			<section>
 				<div class="container">
-					<img src="resources/typhnolmain.png" class="typhmain" alt="typhnol is resting">
+					<img src="../resources/typhnolmain.png" class="typhmain" alt="typhnol is resting">
 					<div class="textmain">
 						<h2>what's up?</h2>
 						<p class="lower">I use this for archiving my art and stuff but if you want you can find some of my interests</p>
@@ -87,12 +87,14 @@
 			const d = new Date();
 			var month = d.getMonth() + 1;
 			var day = d.getDate();
-			var year = d.getFullYear(); 
-			for(let m = 0; m < 13; m++) {
+			var year = d.getFullYear();
+			for(let m = 1; m < 13; m++) {
 			  if(month == 2) {
-				document.getElementById("motm").src = "motm/meme2.gif";
-			  } else if(month == m){
-				document.getElementById("motm").src = "motm/meme"+m+".jpg";
+				document.getElementById("motm").src = "../resources/randimg/meme2.gif";
+			  } else if(month==6||month==8||month==11) {
+				document.getElementById("motm").src = "../resources/randimg/meme"+month+"v3.jpg";
+			  } else {
+				document.getElementById("motm").src = "../resources/randimg/meme"+month+".jpg";
 			  }
 			}
 		</script>

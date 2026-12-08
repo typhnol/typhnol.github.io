@@ -6,7 +6,7 @@
 		<title>TYPHNOL</title>
 		<link href="style.css" rel="stylesheet" type="text/css">
 		<meta name="darkreader-lock">
-		<link rel="icon" type="image/x-icon" href="resources/favicon.ico">
+		<link rel="icon" type="image/x-icon" href="../resources/favicon.ico">
 		<script src="sfx.js" defer></script>
 		<script src="https://chattable.neocities.org/scripts/main.min.js"></script>
 		<script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/p5.js"></script>
@@ -27,7 +27,7 @@
 		<div class="wholething">
 			<div class="titlenav">
 				<header>
-					<h1><img class="title" src="resources/title.gif" alt="Typhnol"></h1>
+					<h1><img class="title" src="../resources/title.gif" alt="Typhnol"></h1>
 				</header>
 				<nav>
 					<a href="javascript:delay('\home.html')" class="navlink lower" id="homelink">Home</a>
@@ -38,7 +38,7 @@
 			</div>
 			<section>
 				<div class="container">
-					<img src="resources/silly.gif" class="typhmain" alt="itsa me">
+					<img src="../resources/silly.gif" class="typhmain" alt="itsa me">
 					<div class="textmain">
 						<h2>what's up?</h2>
 						<p class="lower">I use this for archiving my art and stuff but if you want you can find some of my interests</p>
@@ -57,7 +57,7 @@
 						</div>
 					</div>
 					<div class="updates-section">
-						<h2><img class="updatehead" src="resources/update.gif"></h2>
+						<h2><img class="updatehead" src="../resources/update.gif"></h2>
 						<div class="updates">
 							<!-- 
 							<p class="dateEntry">//<br>ABC</p>
@@ -153,18 +153,20 @@
 					e.preventDefault();
 				}
 			}, false);
+
 			function getRandomInt(min, max) {
 				min = Math.ceil(min);
 				max = Math.floor(max);
-				return Math.floor(Math.random() * (max - min)) + min;
+				return Math.floor(Math.random() * (max - min + 1)) + min;
 			}
-			n = getRandomInt(1,24);
+
+			meme = document.getElementById("motm");
+
+			n = getRandomInt(1,23);
 			if (n==2||n==3||n==12||n==13){
-				document.getElementById("motm").src = "resources/randimg/"+n+".gif";
-			} else if (n==8||n==10){
-				document.getElementById("motm").src = "resources/randimg/"+n+".png";
+				meme.src = "/resources/randimg/"+n+".gif";
 			} else {
-				document.getElementById("motm").src = "resources/randimg/"+n+".jpg";
+				meme.src = "/resources/randimg/"+n+".jpg";
 			}
 			
 			var chatBanner = document.getElementById("chatbanner");

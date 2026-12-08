@@ -74,13 +74,13 @@
 			<p class="dateEntry">1/7/24<br>Website creation. Added homepage.</p>
         </div>
         <h3 id="motmText" class="upper">Meme of the month</h3>
-        <img id="motm" alt="meme of the month" src="motm/meme1.jpg">
+        <img id="motm" alt="meme of the month" src="../resources/randimg/meme1.jpg">
         <h3 id="chatLabel" class="upper">Chat</h3>
         <iframe src='https://iframe.chat/embed?chat=93128641' id='chattable' frameborder='none'></iframe>
       </div>
     </section>
     <section id="section2">
-      <img src="resources/typhnol.png" alt="typhnol" id="typhnol">
+      <img src="../resources/typhnol.png" alt="typhnol" id="typhnol">
 	  <div id="checkboxes">
 		<input type="checkbox" id="rainToggle" onclick="rainToggler()">
 		<label for="rainToggle">Disable rain</label>
@@ -100,17 +100,17 @@
       <h3>Buttons!!!</h3>
       <br>
       <div id="buttons">
-        <a href="https://neocities.org" target="_blank"><img src="resources/neocities.gif" alt="Button to main Neocities page" class="button"></a>
-        <img src="resources/bestviewed.gif" alt="Best viewed on computer monitor" class="button">
-        <a href="https://corru.observer" target="_blank"><img src="resources/corru.gif" alt="Button to corru.observer, a webgame" class="button"></a>
+        <a href="https://neocities.org" target="_blank"><img src="../resources/buttons/neocities.gif" alt="Button to main Neocities page" class="button"></a>
+        <img src="../resources/buttons/bestviewed.gif" alt="Best viewed on computer monitor" class="button">
+        <a href="https://corru.observer" target="_blank"><img src="../resources/buttons/corru.gif" alt="Button to corru.observer, a webgame" class="button"></a>
         <a href="https://v2isdead.com" target="_blank"><img src="https://file.garden/ZRZCFmwU6kvwz15s/buttons/dect2.png" alt="Button to Dream's End Come True, an illustrated dialogue" class="button"></a>
         <a href="https://dimden.dev" target="_blank"><img src="https://dimden.dev/services/images/88x31.gif" alt="Button to Dimden's Neocities page" class="button"></a>
-        <a href="https://adilene.net" target="_blank"><img src="resources/virtualdiva.png" alt="Button to Virtual Diva Neocities page" class="button"></a>
-        <img src="resources/lain.gif" alt="Decorative button with Lain" class="button">
-        <a href="https://fauux.neocities.org" target="_blank"><img src="resources/fauux.gif" alt="Button to fauux Neocities page" class="button"></a>
-		<a href="https://phrogee.neocities.org" target="_blank"><img src="resources/phrogee.gif" class="button" alt="Button to Phrogee's Neocities page"></a>
-		<a href="https://kromercoin.neocities.org" target="_blank"><img src="resources/kromer.gif" class="button" alt="Button to Typhra's Neocities page"></a>
-        <img src="resources/kriswherearewe.png" alt="Kris where the fuck are we" class="button">
+        <a href="https://adilene.net" target="_blank"><img src="../resources/buttons/virtualdiva.png" alt="Button to Virtual Diva Neocities page" class="button"></a>
+        <img src="../resources/buttons/lain.gif" alt="Decorative button with Lain" class="button">
+        <a href="https://fauux.neocities.org" target="_blank"><img src="../resources/buttons/fauux.gif" alt="Button to fauux Neocities page" class="button"></a>
+		<a href="https://phrogee.neocities.org" target="_blank"><img src="../resources/buttons/phrogee.gif" class="button" alt="Button to Phrogee's Neocities page"></a>
+		<a href="https://kromercoin.neocities.org" target="_blank"><img src="../resources/buttons/kromer.gif" class="button" alt="Button to Typhra's Neocities page"></a>
+        <img src="../resources/buttons/kriswherearewe.png" alt="Kris where the fuck are we" class="button">
 		<iframe src="//incr.easrng.net/badge?key=circuitdoom" style="background: url(//incr.easrng.net/bg.gif)" title="increment badge" width="88" height="31" frameborder="0" class="button"></iframe>
       </div>
       <br>
@@ -123,13 +123,13 @@
     var month = d.getMonth() + 1;
     var day = d.getDate();
     var year = d.getFullYear(); 
-    for(let m = 0; m < 13; m++) {
-      if(month == 2) {
-        document.getElementById("motm").src = "motm/meme2.gif";
-      } else if(month == m){
-        document.getElementById("motm").src = "motm/meme"+m+".jpg";
-      }
-    }
+    for(let m = 1; m < 13; m++) {
+			  if(month == 2) {
+				document.getElementById("motm").src = "../resources/randimg/meme2.gif";
+			  } else {
+				document.getElementById("motm").src = "../resources/randimg/meme"+month+".jpg";
+			  }
+			}
 
     var rainToggle = document.getElementById("rainToggle");
     var rainContainer = document.getElementById("rainContainer");

@@ -158,7 +158,7 @@ h2{
 }
 ul {
 	margin:5px 10%;
-	list-style-image:url('resources/karma10icon.png');
+	list-style-image:url(../resources/karma10icon18.png);
 	text-align:left;
 }
 li span{

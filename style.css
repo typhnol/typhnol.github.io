@@ -2,17 +2,20 @@
 
 @font-face {
 	font-family: VCR_OSD;
-	src: url(https://file.garden/Zlk30agh4hF11eOU/VCR_OSD_MONO.woff2);
+	src: url(https://file.garden/Zlk30agh4hF11eOU/VCR_OSD_MONO.woff2),
+	url(resources/VCR_OSD_MONO.woff2);
 }
 
 @font-face {
 	font-family: RWFont;
-	src: url(https://file.garden/Zlk30agh4hF11eOU/rain-world-menu.woff2);
+	src: url(https://file.garden/Zlk30agh4hF11eOU/rain-world-menu.woff2),
+	url(resources/rain-world-menu.woff2);
 }
 
 @font-face {
 	font-family: DTF;
-	src: url(https://file.garden/Zlk30agh4hF11eOU/DTM-Mono.otf);
+	src: url(https://file.garden/Zlk30agh4hF11eOU/DTM-Mono.otf),
+	url(resources/DTM-Mono.otf);
 }
 
 * {
@@ -32,6 +35,91 @@
 	background-color: black;
 }
 
+/* #marquee {
+	transform:translateX(100%);
+	animation:marquee 15s linear infinite;
+}
+#marquee:hover{
+	animation-play-state: paused;
+}
+@keyframes marquee {
+	0% { 
+		transform: translateX(70%); 		
+	}
+	100% { 
+		transform: translateX(-70%); 
+	}
+} */
+
+.wavy {
+	position: relative;
+}
+
+.wavy span {
+	animation: wavy 2s ease-in-out infinite;
+	animation-delay: calc(0.11s * var(--i));
+	position: relative;
+	top: 0;
+	left: 0;
+}
+
+@keyframes wavy {
+	0% {
+		top: 3px;
+	}
+
+	25% {
+		top: -3px;
+	}
+
+	50% {
+		top: 3px;
+	}
+
+	70% {
+		top: -3px;
+	}
+
+	100% {
+		top: 3px;
+	}
+}
+
+.rainbow span {
+	background-image: linear-gradient(90deg, #ff4d6d, #ffa62b, #ffd93d, #6bcb77, #4d96ff, #a95eff, #ff4d6d);
+	background-size: 10000%;
+	-webkit-background-clip: text;
+	background-clip: text;
+	-webkit-text-fill-color: transparent;
+	color: transparent;
+	animation: rainbow 200s linear infinite;
+	animation-delay: calc(0.05s * var(--i));
+}
+
+@keyframes rainbow {
+	0% {
+		background-position: 10000% 0
+	}
+}
+
+.wavyRainbow {
+	position: relative;
+}
+
+.wavyRainbow span {
+	animation: wavy 2s ease-in-out infinite, rainbow 200s linear infinite;
+	animation-delay: calc(0.11s * var(--i)), calc(0.05s * var(--i));
+	position: relative;
+	top: 0;
+	left: 0;
+	background-image: linear-gradient(90deg, #ff4d6d, #ffa62b, #ffd93d, #6bcb77, #4d96ff, #a95eff, #ff4d6d);
+	background-size: 10000%;
+	-webkit-background-clip: text;
+	background-clip: text;
+	-webkit-text-fill-color: transparent;
+	color: transparent;
+}
+
 .upper {
 	text-transform: uppercase;
 }
@@ -43,11 +131,10 @@
 .deactivated {
 	color: rgb(73, 73, 73);
 }
-
 .deactivated:hover {
 	color: rgb(73, 73, 73);
+	cursor: not-allowed;
 }
-
 .deactivated:active {
 	color: rgb(73, 73, 73);
 }
@@ -488,91 +575,6 @@ a:hover {
 	display: inline-block;
 }
 
-/* #marquee {
-	transform:translateX(100%);
-	animation:marquee 15s linear infinite;
-}
-#marquee:hover{
-	animation-play-state: paused;
-}
-@keyframes marquee {
-	0% { 
-		transform: translateX(70%); 		
-	}
-	100% { 
-		transform: translateX(-70%); 
-	}
-} */
-
-.wavy {
-	position: relative;
-}
-
-.wavy span {
-	animation: wavy 2s ease-in-out infinite;
-	animation-delay: calc(0.11s * var(--i));
-	position: relative;
-	top: 0;
-	left: 0;
-}
-
-@keyframes wavy {
-	0% {
-		top: 3px;
-	}
-
-	25% {
-		top: -3px;
-	}
-
-	50% {
-		top: 3px;
-	}
-
-	70% {
-		top: -3px;
-	}
-
-	100% {
-		top: 3px;
-	}
-}
-
-.rainbow span {
-	background-image: linear-gradient(90deg, #ff4d6d, #ffa62b, #ffd93d, #6bcb77, #4d96ff, #a95eff, #ff4d6d);
-	background-size: 10000%;
-	-webkit-background-clip: text;
-	background-clip: text;
-	-webkit-text-fill-color: transparent;
-	color: transparent;
-	animation: rainbow 200s linear infinite;
-	animation-delay: calc(0.05s * var(--i));
-}
-
-@keyframes rainbow {
-	0% {
-		background-position: 10000% 0
-	}
-}
-
-.wavyRainbow {
-	position: relative;
-}
-
-.wavyRainbow span {
-	animation: wavy 2s ease-in-out infinite, rainbow 200s linear infinite;
-	animation-delay: calc(0.11s * var(--i)), calc(0.05s * var(--i));
-	position: relative;
-	top: 0;
-	left: 0;
-	background-image: linear-gradient(90deg, #ff4d6d, #ffa62b, #ffd93d, #6bcb77, #4d96ff, #a95eff, #ff4d6d);
-	background-size: 10000%;
-	-webkit-background-clip: text;
-	background-clip: text;
-	-webkit-text-fill-color: transparent;
-	color: transparent;
-}
-
 footer {
 	margin: 50px 0px;
 }
@@ -660,6 +662,7 @@ li {
 
 li span {
 	display: inline-block;
+	font-size: 18px;
 }
 
 .listcontainer {
@@ -843,59 +846,6 @@ li span {
 	font-size: 15px;
 }
 
-.bloglistcontainer {
-	margin: 10px auto;
-	max-width: 1000px;
-}
-
-.bloglist {
-	margin: auto;
-	padding: 15px 0px 10px 30px;
-	list-style-image: url('resources/karma10icon.png');
-	text-align: left;
-	border-top: solid 1px white;
-	border-bottom: solid 1px white;
-	background-color: rgba(0, 0, 0, 0.8);
-}
-
-.bloglistitem a,
-.bloglistitem span {
-	display: inline-block;
-}
-
-.blogpost {
-	margin: 0px auto;
-	padding: 30px;
-	background-color: rgba(0, 0, 0, 0.8);
-	max-width: 1000px;
-	text-align: left;
-}
-
-.blogpost>h1 {
-	text-align: center;
-}
-
-.blogpost h2,
-.blogpost h3 {
-	margin-top: 1em;
-	margin-bottom: 1em;
-}
-
-.blogpost img {
-	max-width: 100%;
-	height: auto;
-}
-
-.blogpost p {
-	margin-top: 1em;
-	margin-bottom: 1em;
-	text-align: left;
-}
-
-.blogpost ul {
-	font-size: 20px;
-}
-
 .markdownguide {
 	text-align: left;
 	margin: 20px;
@@ -998,9 +948,6 @@ li span {
 		transform:translateX(0%);
 		animation: none;
 	} */
-	.blogpost {
-		padding: 0px 20px;
-	}
 }
 
 @media screen and (max-width: 609px) {

@@ -1,6 +1,6 @@
 @font-face {
   font-family: VCR_OSD;
-  src: url(assets/VCR_OSD_MONO.woff2);
+  src: url(https://file.garden/Zlk30agh4hF11eOU/VCR_OSD_MONO.woff2);
 }
 
 html {
@@ -44,7 +44,7 @@ p{
   padding: 20px;
   margin: auto;
   width: 980px;
-  background: url("assets/texture.gif") fixed;
+  background: url("../resources/texture.gif") fixed;
   background-size: 1000px 760px;
 }
 .sidebar {
