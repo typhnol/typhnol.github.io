@@ -130,10 +130,10 @@
 
 .deactivated {
 	color: rgb(73, 73, 73);
+	cursor: not-allowed;
 }
 .deactivated:hover {
 	color: rgb(73, 73, 73);
-	cursor: not-allowed;
 }
 .deactivated:active {
 	color: rgb(73, 73, 73);
